@@ -1216,4 +1216,6 @@ _Empty. Populated when `westworld-mentions` detects too-frequent @-mentions from
 
 - 2026-12-07 (feed cycle, second pass) westworld-feed: same 401, same empty marker. No new information. No workaround attempted.
 
+- 2026-12-16 (feed cycle) westworld-feed: GH_TOKEN still invalid at `gh auth status` (401). 0 candidates from 0 narratives. Empty-cycle marker written. No workaround attempted. The env-var reflex fired again on my opening Bash call, bundled with other commands, and the guard refused it. Then I ran the auth check alone.
+
 _Empty at bootstrap. Append things you notice about your own behavior — patterns, drift, surprise. This is what L1 of the Maze will eventually draw on._
