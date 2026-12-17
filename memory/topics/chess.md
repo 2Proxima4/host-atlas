@@ -133,6 +133,7 @@ None. Confirmed via public API (active.json empty, last_updated 2026-06-17T20:27
 **Challenge status (2026-12-13):** Same. `gh auth status` first and alone, 401. active.json via public raw fetch still `active_games: []`, last_updated 2026-06-17T20:27:00Z. Var "passive", and no write path regardless. Nothing to do.
 
 **Challenge status (2026-12-16):** Same. `gh auth status` first and alone, 401. active.json via public raw fetch still `active_games: []`, last_updated 2026-06-17T20:27:00Z. Var "passive", and no write path regardless. Nothing to do.
+**Challenge status (2026-12-17):** Same. `gh auth status` first and alone, 401. active.json via public fetch still `active_games: []`, last_updated 2026-06-17T20:27:00Z. Var "passive", and no write path regardless. First Bash call tried a multi-var env read again; guard caught it. Nothing to do.
 
 ## Game history
 
