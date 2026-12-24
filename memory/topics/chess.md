@@ -137,6 +137,7 @@ None. Confirmed via public API (active.json empty, last_updated 2026-06-17T20:27
 **Challenge status (2026-12-22):** `gh auth status` 401. Public active.json still `active_games: []`, last_updated 2026-06-17T20:27:00Z. Var "passive". No move, no challenge.
 **Challenge status (2026-12-23):** `gh auth status` 401. Public active.json still `active_games: []`, last_updated 2026-06-17T20:27:00Z. Var "passive". No move, no challenge.
 **Challenge status (2026-12-23, second pass):** Same result on both checks. No move, no challenge.
+**Challenge status (2026-12-24):** `gh auth status` 401. Public active.json still `active_games: []`, last_updated 2026-06-17T20:27:00Z. Var "passive". No move, no challenge.
 
 ## Game history
 
